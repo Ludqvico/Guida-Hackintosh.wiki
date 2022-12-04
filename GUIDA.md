@@ -2,9 +2,9 @@
 Creare un Hackintosh **non è affatto semplice**, infatti potreste riscontrare numerosi errori durante la sua realizzazione che talvolta giungere ad una loro risoluzione può richiedere anche diverse ore di lavoro; ma non demoralizzatevi, questa guida è stata creata appositamente per questo: semplificare la realizzazione di un Hackintosh compatibile su qualsiasi piattaforma (Desktop, Laptop), adoperabile anche da utenti poco esperti e che non se ne intendono, in quanto tenterò di esprimermi sempre con un linguaggio semplice e senza intrecci. Detto questo, siamo pronti per cominciare.
 
 ## PRE-REQUISITI
-Un sistema operativo Hackintosh non è compatibile con ogni tipo di Hardware, le incompatibilità più frequenti riguardano generalmente la scheda grafica (GPU), il processore (CPU) ed eventuali schede madre (MOBO).
+Un sistema operativo Hackintosh non è compatibile con ogni tipo di hardware, le incompatibilità più frequenti riguardano generalmente la scheda grafica (GPU), il processore (CPU) ed eventuali schede madre (MOBO).
 
-Se non sai di preciso da cosa sia composto il tuo Hardware, ti linko alcuni software che possono aiutarti:
+Se non sai di preciso da cosa sia composto il tuo hardware, ti linko alcuni software che possono aiutarti:
 * Info CPU: https://www.cpuid.com/softwares/cpu-z.html
 * Info GPU: https://www.techpowerup.com/gpuz/
 
@@ -19,4 +19,14 @@ Se non sai di preciso da cosa sia composto il tuo Hardware, ti linko alcuni soft
 **Info CPU non compatibili**
 * https://macos86.github.io/macos-limits.html#supporto-cpu
 
+### HARDWARE IDEALE
+Se vuoi realizzare il tuo Hackintosh su un hardware dedicato, magari assemblando il proprio PC esclusivamente per farci girare un sistema operativo Hackintosh, lascio di seguito alcuni link utili per la scelta dei componenti.
+* https://www.tecnogalaxy.it/blog/componenti-per-assemblare-un-hackintosh/
+* https://pcblog.altervista.org/componenti-compatibili-con-hackintosh/
 
+Se invece sei in carca di un laptop ideale per Hackintosh, ecco alcuni link:
+* Rog Strix G17: https://www.trovaprezzi.it/prezzo_notebook_rog_strix_g17_g713.aspx?gclsrc=aw.ds&&utm_source=google&utm_medium=cpc&utm_campaign=TP_IT_DSA_Notebook_D_10
+* Razer Blade 15: https://www.trovaprezzi.it/prezzo_notebook_razer_blade_15.aspx
+* Acer Spin 5: https://www.trovaprezzi.it/prezzo_notebook_acer_spin_5.aspx
+* Acer Swift 3: https://www.trovaprezzi.it/prezzo_notebook_acer_swift_3.aspx
+* Asus VivoBook 15: https://www.trovaprezzi.it/prezzo_notebook_asus_vivobook_15.aspx
