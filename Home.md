@@ -40,4 +40,4 @@ Se invece sei in carca di un laptop ideale per Hackintosh, ecco alcuni link:
 
 ***
 
-# [Fase preliminare: crea il supporto di installazione USB](https://github.com/Ludqvico/Guida-Hackintosh-Completa-in-ITALIANO/wiki/Fase-preliminare:-crea-il-supporto-di-installazione-USB)
+# [Fase preliminare: crea il supporto di installazione USB](https://github.com/Ludqvico/Guida-Hackintosh/wiki/1.-Fase-preliminare:-crea-il-supporto-di-installazione-USB)
