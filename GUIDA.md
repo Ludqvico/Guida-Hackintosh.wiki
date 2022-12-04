@@ -13,11 +13,13 @@ Se non sai di preciso da cosa sia composto il tuo hardware, ti linko alcuni soft
 * Tutte le dGPU NVIDIA "RTX" di ogni generazione (es: RTX 2060, RTX 3070 Ti, RTX 4080)
 * Tutte le dGPU NVIDIA "GTX 16xx" (es: GTX 1650, GTX 1660 Ti)
 * Tutte le dGPU AMD "Lexa Series" (es: WX 3100, WX 2100, RX 550X)
-* Le seguenti iGPU Intel (https://telegra.ph/Hackintosh---iGPU-Intel-NON-SUPPORTATE-12-04)
 * Tutte le iGPU su CPU AMD APU
+* Le seguenti iGPU Intel (https://telegra.ph/Hackintosh---iGPU-Intel-NON-SUPPORTATE-12-04)
 
 **Info CPU non compatibili**
 * https://macos86.github.io/macos-limits.html#supporto-cpu
+
+***
 
 ### HARDWARE IDEALE
 Se vuoi realizzare il tuo Hackintosh su un hardware dedicato, magari assemblando il proprio PC esclusivamente per farci girare un sistema operativo Hackintosh, lascio di seguito alcuni link utili per la scelta dei componenti.
@@ -30,3 +32,8 @@ Se invece sei in carca di un laptop ideale per Hackintosh, ecco alcuni link:
 * Acer Spin 5: https://www.trovaprezzi.it/prezzo_notebook_acer_spin_5.aspx
 * Acer Swift 3: https://www.trovaprezzi.it/prezzo_notebook_acer_swift_3.aspx
 * Asus VivoBook 15: https://www.trovaprezzi.it/prezzo_notebook_asus_vivobook_15.aspx
+
+***
+
+### Per maggiori informazioni relative ai requisiti minimi o consigliati relativi al vostro hardware, allego la guida ufficiale di OpenCore (la piattaforma che sfrutteremo per realizzare questo Hackintosh).
+* Requisiti: https://dortania.github.io/OpenCore-Install-Guide/macos-limits.html
