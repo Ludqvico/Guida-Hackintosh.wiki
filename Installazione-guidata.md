@@ -39,3 +39,30 @@ Se invece sei in carca di un laptop ideale per Hackintosh, ecco alcuni link:
 
 ### Per maggiori informazioni relative ai requisiti minimi o consigliati relativi al vostro hardware, allego la guida ufficiale di OpenCore (la piattaforma che sfrutteremo per realizzare questo Hackintosh).
 * Requisiti: https://dortania.github.io/OpenCore-Install-Guide/macos-limits.html
+
+***
+
+# Fase preliminare: crea il supporto di installazione USB
+Siamo pronti per iniziare: prima di tutto per seguire questa fase sarà necessario possedere un suppporto USB (USB Drive) con i seguenti requisiti:
+* Almeno 4GB di memoria
+* Qualora sia superiore di 16 GB formattere sempre il drive in FAT32
+
+In questa guida seguiremo il suddetto metodo "Online", effettuabile da macOS/Linux o Windows. Qui approfondiremo la versione per Windows.
+
+### PRE-REQUISITI:
+* Connessione ad internet (cablata o wireless)
+* Python eseguibile da CMD (Da scaricare da qui: https://apps.microsoft.com/store/detail/python-310/9PJPW5LDXLZ5?hl=it-it&gl=it)
+
+### EFI
+Per prima cosa scarica la seguente release di OpenCore https://github.com/acidanthera/OpenCorePkg/releases, ed estrai il contenuto dell'archivio all'interno di una directory che chiameremo convenzionalmente `OpenCore Pkg`.
+
+Dopodiché naviga nella path `...\OpenCore Pkg\X64` e copia la cartella `EFI`.
+
+Ora recati nel `Desktop` (o nella directory che più ti fa comodo) e crea una nuova cartella che chiameremo `Hackintosh`, successivamente accedi all'interno di quest'ultima e incolla la cartella `EFI` precedentemente copiata.
+
+### OTTIMIZZAZIONE
+Una volta fatto ciò sarà necessario rimuovere alcuni file al momento superflui.
+
+Per prima cosa recati in `...\Hackintosh\EFI\OC\Drivers`, e rimuovi tutti i file `.efi` tranne `OpenRuntime.efi`.
+
+Successivamente recati in `...\Hackintosh\EFI\OC\Tools`, e ripeti il medesimo procedimento rimuovendo ogni file a discapito di `OpenShell.efi`.
