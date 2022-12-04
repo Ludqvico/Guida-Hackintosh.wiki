@@ -7,6 +7,7 @@ Un sistema operativo Hackintosh non è compatibile con ogni tipo di Hardware, le
 Se non sai di preciso da cosa sia composto il tuo Hardware, ti linko alcuni software che possono aiutarti:
 * Info CPU: https://www.cpuid.com/softwares/cpu-z.html
 * Info GPU: https://www.techpowerup.com/gpuz/
+
 ### INCOMPATIBILITÀ NOTE
 **dGPU (Dedicate) e iGPU (Integrate)**
 * Tutte le dGPU NVIDIA "RTX" di ogni generazione (es: RTX 2060, RTX 3070 Ti, RTX 4080)
@@ -14,5 +15,8 @@ Se non sai di preciso da cosa sia composto il tuo Hardware, ti linko alcuni soft
 * Tutte le dGPU AMD "Lexa Series" (es: WX 3100, WX 2100, RX 550X)
 * Le seguenti iGPU Intel (https://telegra.ph/Hackintosh---iGPU-Intel-NON-SUPPORTATE-12-04)
 * Tutte le iGPU su CPU AMD APU
+
+**Info CPU non compatibili**
+* https://macos86.github.io/macos-limits.html#supporto-cpu
 
 
