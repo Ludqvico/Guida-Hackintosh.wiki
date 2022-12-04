@@ -25,7 +25,7 @@ Se vuoi realizzare il tuo Hackintosh su un hardware dedicato, magari assemblando
 * https://pcblog.altervista.org/componenti-compatibili-con-hackintosh/
 
 Se invece sei in carca di un laptop ideale per Hackintosh, ecco alcuni link:
-* Rog Strix G17: https://www.trovaprezzi.it/prezzo_notebook_rog_strix_g17_g713.aspx?gclsrc=aw.ds&&utm_source=google&utm_medium=cpc&utm_campaign=TP_IT_DSA_Notebook_D_10
+* Rog Strix G17: https://www.trovaprezzi.it/prezzo_notebook_rog_strix_g17_g713.aspx
 * Razer Blade 15: https://www.trovaprezzi.it/prezzo_notebook_razer_blade_15.aspx
 * Acer Spin 5: https://www.trovaprezzi.it/prezzo_notebook_acer_spin_5.aspx
 * Acer Swift 3: https://www.trovaprezzi.it/prezzo_notebook_acer_swift_3.aspx
