@@ -1,6 +1,6 @@
 ### Siamo pronti per iniziare: prima di tutto per seguire questa fase sarà necessario possedere un suppporto USB (USB Drive) con i seguenti requisiti:
-* Almeno **4GB** di memoria
-* Drive formattato in **FAT32** con **[Rufus](https://rufus.ie/it/)**
+* Almeno `4GB` di memoria
+* Drive formattato in `FAT32` con **[Rufus](https://rufus.ie/it/)**
 
 In questa guida seguiremo il suddetto metodo "Online", effettuabile da macOS/Linux o Windows. Qui approfondiremo la versione per Windows.
 
