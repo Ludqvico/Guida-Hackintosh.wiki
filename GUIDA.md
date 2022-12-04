@@ -16,6 +16,8 @@ Se non sai di preciso da cosa sia composto il tuo hardware, ti linko alcuni soft
 * Tutte le iGPU su CPU AMD APU
 * Le seguenti iGPU Intel (https://telegra.ph/Hackintosh---iGPU-Intel-NON-SUPPORTATE-12-04)
 
+> Nota per quanto riguarda l'incopatibilità con GPU: diversi laptop e desktop potrebbero possedere sia una CPU con grafica integrata che una scheda video dedicata. Esempio: Un Intel Core i7 9700k possiede la iGPU (UHD 630), la quale non è usata poiché al suo posto viene sfruttata una scheda video dedicata, mettiamo caso una RTX 3060 Ti. In quanto questa dGPU non è supportata da Hackintosh, tramite il BIOS si può impostare come output primario la iGPU, e di conseguenza poter effettuare l'Hackintosh.
+
 **Info CPU non compatibili**
 * https://macos86.github.io/macos-limits.html#supporto-cpu
 
